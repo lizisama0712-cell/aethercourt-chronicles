@@ -1,0 +1,70 @@
+{
+  "file": "HairSample_Female.vrm",
+  "source": "https://github.com/madjin/vrm-samples/blob/e16eb187100149a315ad92c3c9968f1d5baa6c7d/vroid/beta/HairSample_Female.vrm",
+  "commit": "e16eb187100149a315ad92c3c9968f1d5baa6c7d",
+  "gitBlob": "0e5235f9a7972fbcbceb74960479b208c27a8707",
+  "bytes": 17518216,
+  "sha256": "adfd242317aaabc773f31f7fff7b013979fbb5baa47e97427a78913d9cb4e979",
+  "license": "CC0-1.0",
+  "licenseSource": "https://vroid.pixiv.help/hc/en-us/articles/4402614652569-Do-VRoid-Studio-s-sample-models-come-with-conditions-of-use",
+  "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "vrmVersion": "0.0",
+  "meta": {
+    "version": "",
+    "author": "",
+    "contactInformation": "",
+    "reference": "",
+    "title": "HairSample_Female",
+    "texture": 24,
+    "allowedUserName": "Everyone",
+    "violentUssageName": "Allow",
+    "sexualUssageName": "Allow",
+    "commercialUssageName": "Allow",
+    "otherPermissionUrl": "",
+    "licenseName": "CC0",
+    "otherLicenseUrl": ""
+  },
+  "humanoidBones": 54,
+  "images": 25,
+  "vertices": 19520,
+  "triangles": 27068,
+  "meshes": [
+    {
+      "name": "Face.baked",
+      "primitives": 10,
+      "vertices": 2361,
+      "triangles": 3158,
+      "morphTargets": 41
+    },
+    {
+      "name": "Body.baked",
+      "primitives": 6,
+      "vertices": 7131,
+      "triangles": 11526,
+      "morphTargets": 0
+    },
+    {
+      "name": "Hair001.baked",
+      "primitives": 108,
+      "vertices": 10028,
+      "triangles": 12384,
+      "morphTargets": 0
+    }
+  ],
+  "materials": [
+    "F00_000_00_FaceMouth_00_FACE",
+    "F00_000_00_EyeWhite_00_EYE",
+    "F00_000_00_FaceEyeline_00_FACE",
+    "F00_000_00_FaceEyelash_00_FACE",
+    "F00_000_00_FaceBrow_00_FACE",
+    "F00_000_00_EyeIris_00_EYE",
+    "F00_000_00_EyeHighlight_00_EYE",
+    "F00_000_00_Face_00_SKIN",
+    "F00_000_00_EyeExtra_01_EYE",
+    "F00_002_02_Body_00_SKIN",
+    "F00_002_01_Tops_01_CLOTH",
+    "F00_002_01_Shoes_01_CLOTH",
+    "F00_000_Hair_00_HAIR_01",
+    "F00_000_Hair_00_HAIR_02"
+  ]
+}

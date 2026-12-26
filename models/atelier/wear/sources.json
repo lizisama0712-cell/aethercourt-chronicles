@@ -1,0 +1,100 @@
+{
+  "repo": "https://github.com/lolgg313/Heaven3D",
+  "revision": "14bc4c5084beaecfbfef8efc1218c875c00028a1",
+  "license": "https://github.com/lolgg313/Heaven3D/blob/14bc4c5084beaecfbfef8efc1218c875c00028a1/packages/mh_characters/ASSETS_LICENSE.md",
+  "cc0": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt",
+  "upstream_sha256": {
+    "core.npz": "d6c121a2a11363c2c184740e586c5ecb98026bb286a8afa988f1ed2aa9d77cd8",
+    "targets.npz": "a7d157d774a29e086ab223ced21593be2d2bf654926668da19982ca1ce9aafc4",
+    "parts/toigo_ankle_boots_female.npz": "853209b6eca7b43fb72edeadfb8b45614caecc9a0d226a9f5d4c160d4b64287c",
+    "parts/toigo_lace_frill_socks.npz": "48ed66afc7f846be6855debde0fcf30674ba7d2e7cc3d3ee8d568d61372bba3c",
+    "parts/toigo_long_full_skirt.npz": "79604ce39e3a8376f6ab60da88b2eed42f63f6bba42df5fd9464451b48127cfd",
+    "parts/toigo_mj_cloth_shoes.npz": "e92b061feff099d2fce1d8125255677c02d49dd69d5d381de21dd45ce9a45c5f",
+    "parts/toigo_skirt_with_lace_ruffle.npz": "7bda2a61eba9cb9c74110743b266dc0bf4bcd0f7f4c69bd83ead8944ba5c4710"
+  },
+  "items": {
+    "toigo_ankle_boots_female": {
+      "author": "MargaretToigo",
+      "pack": "shoes01",
+      "source": "http://www.makehumancommunity.org/node/1738",
+      "provenance": "https://static.makehumancommunity.org/assets/assetpacks/shoes01.html",
+      "license": "CC0-1.0",
+      "github": "https://github.com/lolgg313/Heaven3D/blob/14bc4c5084beaecfbfef8efc1218c875c00028a1/packages/mh_characters/assets/parts/toigo_ankle_boots_female.npz",
+      "roles": [
+        0,
+        2,
+        3,
+        5,
+        7
+      ],
+      "vertices": 2530,
+      "triangles": 4120,
+      "obj_lf_sha256": "8e9b4fc5107d6e692f4520ef2ad87a1e59dd8ce15c3ad14a3641aa9ff3f1d7c0"
+    },
+    "toigo_lace_frill_socks": {
+      "author": "MargaretToigo",
+      "pack": "underwear04",
+      "source": "http://www.makehumancommunity.org/node/1078",
+      "provenance": "https://static.makehumancommunity.org/assets/assetpacks/underwear04.html",
+      "license": "CC0-1.0",
+      "github": "https://github.com/lolgg313/Heaven3D/blob/14bc4c5084beaecfbfef8efc1218c875c00028a1/packages/mh_characters/assets/parts/toigo_lace_frill_socks.npz",
+      "roles": [
+        1,
+        4,
+        6
+      ],
+      "vertices": 748,
+      "triangles": 1152,
+      "obj_lf_sha256": "3af3c8e83f407c66235aef5ec1178913d10861957fb2457cedda5881b4d5fb4a"
+    },
+    "toigo_long_full_skirt": {
+      "author": "MargaretToigo",
+      "pack": "skirts01",
+      "source": "http://www.makehumancommunity.org/node/1727",
+      "provenance": "https://static.makehumancommunity.org/assets/assetpacks/skirts01.html",
+      "license": "CC0-1.0",
+      "github": "https://github.com/lolgg313/Heaven3D/blob/14bc4c5084beaecfbfef8efc1218c875c00028a1/packages/mh_characters/assets/parts/toigo_long_full_skirt.npz",
+      "roles": [
+        0,
+        1,
+        5,
+        7
+      ],
+      "vertices": 3136,
+      "triangles": 5848,
+      "obj_lf_sha256": "201ef27409507e66ff6c52f5609321c49563a4bc998e64eab4046cba71910e62"
+    },
+    "toigo_mj_cloth_shoes": {
+      "author": "MargaretToigo",
+      "pack": "shoes01",
+      "source": "http://www.makehumancommunity.org/node/1700",
+      "provenance": "https://static.makehumancommunity.org/assets/assetpacks/shoes01.html",
+      "license": "CC0-1.0",
+      "github": "https://github.com/lolgg313/Heaven3D/blob/14bc4c5084beaecfbfef8efc1218c875c00028a1/packages/mh_characters/assets/parts/toigo_mj_cloth_shoes.npz",
+      "roles": [
+        1,
+        4,
+        6
+      ],
+      "vertices": 822,
+      "triangles": 1004,
+      "obj_lf_sha256": "7331ca96e13f58c1b4b1e7e0e606779bfa1140039f5678749b6060672feacf7f"
+    },
+    "toigo_skirt_with_lace_ruffle": {
+      "author": "MargaretToigo",
+      "pack": "skirts01",
+      "source": "http://www.makehumancommunity.org/node/1731",
+      "provenance": "https://static.makehumancommunity.org/assets/assetpacks/skirts01.html",
+      "license": "CC0-1.0",
+      "github": "https://github.com/lolgg313/Heaven3D/blob/14bc4c5084beaecfbfef8efc1218c875c00028a1/packages/mh_characters/assets/parts/toigo_skirt_with_lace_ruffle.npz",
+      "roles": [
+        3,
+        4,
+        6
+      ],
+      "vertices": 3092,
+      "triangles": 5576,
+      "obj_lf_sha256": "fd95f25632d45e73d33b58692fddf9520d8eef981cdfd4e4a44ce70469825a71"
+    }
+  }
+}
