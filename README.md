@@ -2,9 +2,9 @@
 
 ## 直接玩
 
-[下载单文件 HTML](https://github.com/lizisama0712-cell/aethercourt-chronicles/releases/download/v1.0.0/AetherCourt-offline.html)　·　[打开发布页](https://github.com/lizisama0712-cell/aethercourt-chronicles/releases/tag/v1.0.0)
+[在线试玩](https://lizisama0712-cell.github.io/aethercourt-chronicles/)　·　[下载单文件 HTML](https://github.com/lizisama0712-cell/aethercourt-chronicles/releases/download/v1.0.0/AetherCourt-offline.html)　·　[Windows 客户端与制作资料](https://github.com/lizisama0712-cell/aethercourt-chronicles/releases/tag/v1.0.0)
 
-将 HTML 保存到本地，用 Chrome 或 Edge 打开即可单机游玩。联机请用发布页中的 Windows 客户端或按下方说明启动房间服务。不同入口的进度可在「存档管理」中通过 JSON 迁移。
+在线试玩和离线 HTML 都支持单人游玩。离线版约 79 MB，下载后用 Chrome 或 Edge 打开。局域网联机请用发布页中的 Windows 客户端或按下方说明启动房间服务。各入口的存档分开保存，切换前可在「存档管理」中导出 JSON，到新入口后再导入。
 
 ![八位议员的游戏模型](models/sheets/全员.png)
 
