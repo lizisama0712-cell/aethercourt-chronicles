@@ -1,0 +1,12 @@
+node_modules/
+.dev/
+.review/
+reports/
+dist/
+offline.html
+assets.sha256
+game-server.mjs
+*.log
+*.blend1
+__pycache__/
+.env

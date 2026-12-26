@@ -1,0 +1,28 @@
+{
+  "name": "aethercourt",
+  "version": "1.0.0",
+  "description": "空中圣阁：议会纪事",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node tools/dev.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "check": "npm run build && npm test && npm run smoke && node tests/shots.mjs && node tests/walk-browser.mjs && node tests/story-browser.mjs && node tests/council-browser.mjs --3d && node tests/hair-motion.mjs && node tests/theatre.mjs && node tests/resilience.mjs && node tests/layout.mjs",
+    "exchange": "node tools/exchange.mjs",
+    "lan": "node server.mjs --lan"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "three": "0.179.1",
+    "ws": "8.23.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.57.0"
+  }
+}

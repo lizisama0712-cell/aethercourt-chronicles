@@ -1,0 +1,8 @@
+* -text
+*.glb binary
+*.blend binary
+*.vrm binary
+*.mp3 binary
+*.png binary
+*.webp binary
+*.npz binary

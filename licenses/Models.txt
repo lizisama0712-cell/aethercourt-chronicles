@@ -1,0 +1,13 @@
+《空中圣阁：议会纪事》角色素材说明
+
+八位主角面部与双手以 VRoid Studio 的 HairSample_Female 模板为基础，重新调整五官、姿态、肤色和眼睛。模板按 CC0 1.0 提供。
+https://vroid.pixiv.help/hc/en-us/articles/4402614652569-Do-VRoid-Studio-s-sample-models-come-with-conditions-of-use
+https://github.com/madjin/vrm-samples/blob/e16eb187100149a315ad92c3c9968f1d5baa6c7d/vroid/beta/HairSample_Female.vrm
+
+五件裙子与鞋袜的版型由 MargaretToigo 创作，通过 MakeHuman Community 发布。采用 Heaven3D 收录的 CC0 1.0 数据。
+https://github.com/lolgg313/Heaven3D/blob/14bc4c5084beaecfbfef8efc1218c875c00028a1/packages/mh_characters/ASSETS_LICENSE.md
+https://static.makehumancommunity.org/assets/assetpacks/skirts01.html
+https://static.makehumancommunity.org/assets/assetpacks/shoes01.html
+https://static.makehumancommunity.org/assets/assetpacks/underwear04.html
+
+CC0 的说明仅针对以上原始素材。游戏源码包中 docs/模型来源.md 和 models/atelier/wear/README.md 列有原件、版本、制作者和使用部位。

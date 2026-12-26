@@ -1,0 +1,35 @@
+﻿param([Parameter(Mandatory=$true)] [string] $FilePath)
+Add-Type -AssemblyName System.Drawing
+$bitmap=[Drawing.Bitmap]::new(256,256)
+$g=[Drawing.Graphics]::FromImage($bitmap)
+$g.SmoothingMode=[Drawing.Drawing2D.SmoothingMode]::AntiAlias
+$g.Clear([Drawing.Color]::Transparent)
+$brush=[Drawing.Drawing2D.LinearGradientBrush]::new([Drawing.Point]::new(0,0),[Drawing.Point]::new(210,256),[Drawing.Color]::FromArgb(26,86,107),[Drawing.Color]::FromArgb(5,16,36))
+$gold=[Drawing.Pen]::new([Drawing.Color]::FromArgb(255,215,144),5.0)
+$g.FillEllipse($brush,5,5,246,246)
+$g.DrawEllipse($gold,8,8,240,240)
+$g.TranslateTransform(128,128)
+$gold.Width=3
+$g.DrawEllipse($gold,-94,-94,188,188)
+for($i=0;$i -lt 48;$i++){
+    $g.RotateTransform(7.5)
+    $g.DrawLine($gold,0,-98,0,(-101-($i % 2)*5))
+}
+$g.RotateTransform(-16)
+$gold.Width=6
+$g.DrawEllipse($gold,-111,-38,222,76)
+$g.RotateTransform(16)
+$g.FillPolygon([Drawing.Brushes]::Bisque,[Drawing.Point[]]@([Drawing.Point]::new(0,-102),[Drawing.Point]::new(21,-22),[Drawing.Point]::new(66,0),[Drawing.Point]::new(21,20),[Drawing.Point]::new(0,102),[Drawing.Point]::new(-21,20),[Drawing.Point]::new(-66,0),[Drawing.Point]::new(-21,-22)))
+$g.FillPolygon([Drawing.Brushes]::Teal,[Drawing.Point[]]@([Drawing.Point]::new(0,-55),[Drawing.Point]::new(21,0),[Drawing.Point]::new(0,52),[Drawing.Point]::new(-21,0)))
+$g.FillPolygon([Drawing.Brushes]::Aquamarine,[Drawing.Point[]]@([Drawing.Point]::new(0,-55),[Drawing.Point]::new(21,0),[Drawing.Point]::new(0,52)))
+$g.Dispose()
+$ms=[IO.MemoryStream]::new()
+$bitmap.Save($ms,[Drawing.Imaging.ImageFormat]::Png)
+$bitmap.Dispose()
+$wr=[IO.BinaryWriter]::new([IO.File]::Create($FilePath))
+$wr.Write([byte[]]@(0,0,1,0,1,0,0,0,0,0,1,0,32,0))
+$wr.Write([int]$ms.Length)
+$wr.Write([int]22)
+$wr.Write($ms.ToArray())
+$wr.Dispose()
+$ms.Dispose()

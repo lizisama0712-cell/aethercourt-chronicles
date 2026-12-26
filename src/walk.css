@@ -1,0 +1,343 @@
+.walker,
+.walk-touch,
+.letter-screen {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.walk-touch {
+  touch-action: none;
+  cursor: grab;
+}
+.walk-touch:active {
+  cursor: grabbing;
+}
+.walk-head,
+.walk-places,
+.walk-commands,
+.walk-pad,
+.walk-tip {
+  position: absolute;
+}
+.walk-head {
+  left: var(--edge);
+  top: 25px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 12px 28px 12px 14px;
+  background: linear-gradient(90deg, #02152aea 65%, transparent);
+  color: var(--gold);
+}
+.walk-head strong {
+  font: 600 clamp(16px, 1.4vw, 22px)/1.35 var(--serif);
+}
+.walk-head small {
+  color: #ebefef;
+}
+.walk-places {
+  right: var(--edge);
+  top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.walk-places button {
+  background: #06152cda;
+  padding: 10px 14px;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  border: 1px solid #cfbb8e77;
+  font-size: 14px;
+}
+.walk-places button[aria-pressed='true'] {
+  background: #efd79f;
+  color: var(--ink);
+}
+.walk-places button[aria-pressed='true'] small {
+  color: var(--ink);
+}
+.walk-commands {
+  right: var(--edge);
+  bottom: 9%;
+  display: flex;
+  gap: 9px;
+}
+.walk-commands.flat {
+  right: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+}
+.walk-speak {
+  background: linear-gradient(105deg, #12414c, #0c2c3e);
+  color: #fcf2d9;
+  border-color: #b9e6d5;
+}
+.visit-screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 2.5% 6%;
+  background: linear-gradient(90deg, transparent 20%, #00162944 45%, #001529de);
+}
+.visit {
+  width: min(52%, 615px);
+  max-height: 100%;
+  overflow: auto;
+  padding: clamp(22px, 2.45vw, 44px);
+  background: linear-gradient(139deg, #142e47ed, #07192df5);
+  border: 1px solid var(--line);
+  box-shadow: 0 18px 75px #07152b6b;
+}
+.visit-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 12px 0;
+  gap: 4px;
+}
+.visit-tabs button {
+  flex: auto;
+  padding: 8px 5px;
+}
+.visit-lead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.visit h2 {
+  margin: 12px 0 18px;
+  font: 600 clamp(24px, 2.18vw, 37px)/1.2 var(--serif);
+  letter-spacing: 0.08em;
+}
+.visit h3 {
+  color: var(--gold);
+  letter-spacing: 0.06em;
+}
+.visit h3 small {
+  font: 400 13px/1.3 var(--sans);
+  color: #d3dde4;
+}
+.visit p {
+  font: 500 clamp(16px, 1.24vw, 23px)/1.87 var(--serif);
+  margin: 12px 0 20px;
+}
+.visit p.visit-reminder {
+  color: #cfdbdf;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+.visit-options {
+  display: grid;
+  gap: 10px;
+}
+.visit-options button {
+  background: #1d4057b8;
+  padding: 16px 20px;
+  border: 1px solid #cdb6885e;
+  display: grid;
+  text-align: left;
+  gap: 8px;
+}
+.visit-options button:hover {
+  border-color: var(--gold);
+  background: #30566d;
+}
+.visit-options button small {
+  color: #b1e6dd;
+}
+.visit p.visit-said {
+  color: var(--gold);
+  padding: 8px 18px;
+  border-left: 2px solid var(--gold);
+  background: #fff1cd0c;
+}
+.walk-pad {
+  left: var(--edge);
+  bottom: 9%;
+  width: 120px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #f4d592aa;
+  background: #0d223991;
+  display: grid;
+  place-items: center;
+  box-shadow: inset 0 0 0 10px #ffffff16;
+  touch-action: none;
+}
+.walk-pad i {
+  width: 48px;
+  height: 48px;
+  background: #ffebbfaf;
+  border: 2px solid #f7f3d2;
+  box-shadow: 0 2px 8px #0004;
+  border-radius: 50%;
+}
+.walk-tip {
+  bottom: 2%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 95%;
+  padding: 5px 16px;
+  background: linear-gradient(90deg, transparent, #051729c9 10% 90%, transparent);
+  text-align: center;
+  text-shadow:
+    0 1px 5px #071a30,
+    0 0 3px #071a30;
+  color: white;
+  font-size: 13px;
+  pointer-events: none;
+}
+.letter-screen {
+  background: #05122296;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+.letter {
+  width: min(100%, 550px);
+  max-height: 100%;
+  overflow: auto;
+  background: linear-gradient(137deg, #e4d5b3, #fff6dd 52%, #efdcb3);
+  padding: clamp(24px, 3.5vw, 58px);
+  box-shadow:
+    0 15px 70px #01091999,
+    inset 0 0 0 7px #eddcbd,
+    inset 0 0 0 8px #b48d55;
+  color: #172538;
+}
+.letter h2 {
+  margin-top: 12px;
+  font-size: 27px;
+}
+.letter .eyebrow {
+  color: #6d533c;
+}
+.letter p {
+  font: 500 18px/2 var(--serif);
+  letter-spacing: 0.07em;
+  margin: 22px 0;
+  text-indent: 2em;
+}
+.letter .author {
+  text-align: right;
+}
+.letter .actions {
+  margin-top: 26px;
+}
+@media (max-width: 759px) {
+  .walk-head {
+    top: 10px;
+    left: 10px;
+    gap: 8px;
+  }
+  .walk-places {
+    top: 68px;
+    right: 6px;
+    gap: 4px;
+  }
+  .walk-places button {
+    gap: 8px;
+    font-size: 12px;
+    padding: 7px;
+  }
+  .walk-pad {
+    width: 94px;
+    bottom: 10%;
+  }
+  .walk-pad i {
+    width: 37px;
+    height: 37px;
+  }
+  .walk-commands .btn {
+    font-size: 13px;
+    padding: 9px;
+  }
+}
+@media (max-width: 759px) and (min-height: 560px) {
+  .visit-screen {
+    align-items: flex-end;
+    padding: 0;
+    background: linear-gradient(transparent 20%, #071526bf);
+  }
+  .visit {
+    width: 100%;
+    max-height: 60%;
+    padding: 14px 19px calc(18px + var(--safe-b));
+  }
+  .visit h2 {
+    font-size: 22px;
+    margin: 0 0 10px;
+  }
+  .visit p {
+    line-height: 1.67;
+    margin: 8px 0 12px;
+  }
+  .visit-options button {
+    padding: 11px 12px;
+    font-size: 14px;
+  }
+  .walk-commands:not(.flat) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    bottom: 8%;
+    gap: 6px;
+  }
+  .walk-commands .walk-speak {
+    grid-column: 1/-1;
+  }
+  .walk-commands.flat {
+    flex-direction: column;
+    max-width: 96%;
+    align-items: stretch;
+  }
+}
+@media (max-height: 550px) {
+  .walk-places {
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    top: 6px;
+    right: 0;
+  }
+  .walk-places button {
+    gap: 5px;
+    font-size: 12px;
+    padding: 7px;
+  }
+  .walk-head {
+    top: 50px;
+    left: 0;
+  }
+  .walk-pad {
+    width: 95px;
+  }
+  .walk-tip {
+    display: none;
+  }
+  .visit-screen {
+    padding: 8px;
+  }
+  .visit {
+    padding: 14px;
+    width: 54%;
+  }
+  .walk-commands {
+    bottom: 5%;
+  }
+  .walk-commands .btn {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+  .walk-places {
+    overflow-x: auto;
+    justify-content: safe center;
+  }
+  .walk-places button {
+    flex: none;
+  }
+}
